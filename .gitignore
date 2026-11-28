@@ -1,0 +1,13 @@
+/smartfarm_runtime/
+/radar_params.json
+/radar_params.json.bak
+/smartfarm_params.json.bak
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/.vscode/
+/docs/_site/
+/docs/.jekyll-cache/
+/docs/.jekyll-metadata

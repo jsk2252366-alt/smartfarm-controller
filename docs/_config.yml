@@ -1,0 +1,7 @@
+theme: jekyll-theme-cayman
+title: 스마트팜 개발 노트
+description: 자동 환기와 운영자 승인을 구현한 반자동 제어기
+lang: ko
+timezone: Asia/Seoul
+permalink: /posts/:title/
+show_downloads: false
